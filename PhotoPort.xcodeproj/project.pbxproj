@@ -1,0 +1,754 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		090F17F24699EC715A22377D /* LiveTemplate.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1646F173C1B7C36914E49A5D /* LiveTemplate.plist */; };
+		0A24C01DAC9A1C8D2622D2AE /* ReceiverUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C5A9A5CF2156129DC0E298 /* ReceiverUITests.swift */; };
+		1384D6D836873CA8B3697EDA /* Package.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FE94E484FD07CBE72945F2F /* Package.swift */; };
+		2642C2C567867DEC5D940779 /* Ledger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 932972AF64C8B502FC6951C5 /* Ledger.swift */; };
+		3F44F2FE66D7F384C08CF412 /* PhotoPort.icns in Resources */ = {isa = PBXBuildFile; fileRef = 04C52ABFA7B40361A9A71CDD /* PhotoPort.icns */; };
+		42E318FBD086471797E268BF /* Motion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A83D151133EA95FE165EA55 /* Motion.swift */; };
+		486F7EFDBF871335ECA1B173 /* DirectImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4947F908FD379E03DC1367 /* DirectImport.swift */; };
+		6EBF996BB092CA572192F70B /* LiveTemplate.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1646F173C1B7C36914E49A5D /* LiveTemplate.plist */; };
+		72201663342CDAA53622EA66 /* PhotoPortMedia in Embed Dependencies */ = {isa = PBXBuildFile; fileRef = C6A0BD412F6543A5D9364903 /* PhotoPortMedia */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		79BBAC194F0D852D44CC4565 /* PlaybackProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 054AE15182CF9B8221B7E268 /* PlaybackProbe.swift */; };
+		816DC7EAA1BE4225CC2C8426 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F6B9C890369ADA3154F8F425 /* Assets.xcassets */; };
+		82DC205AA12251496197B516 /* bridge in Resources */ = {isa = PBXBuildFile; fileRef = 1C7DF594465BAE425D638B7A /* bridge */; };
+		9C87E64256E4B65678531B0A /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5496BDA22B20A89408760B86 /* Home.swift */; };
+		9EEFF66E6E68ECB27CAEF89B /* Motion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A83D151133EA95FE165EA55 /* Motion.swift */; };
+		B28B47762BCB34AAA7A3FE48 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E40D3FA0FDBE6A12B022D15 /* main.swift */; };
+		DC4DF7D91B1533727E7D22BD /* USBInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2816460A3A42C1C4C8F6795 /* USBInbox.swift */; };
+		DF9042FED284E18276DA5E02 /* Peer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCAA025CBE749157C1D1325C /* Peer.swift */; };
+		E04BFFB61BB52F540EB49307 /* PeerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A081950D908DB91076554106 /* PeerTests.swift */; };
+		E9036FEACE942D0113D5ADA3 /* Importer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B39DC75F3E706EA240EAA24A /* Importer.swift */; };
+		EA71507A7891675399FBA52F /* PhotoPortMac.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7A4ACA437D5E4C1ED0E1FF8 /* PhotoPortMac.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2E7648EC77BEC52E8DC00A46 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1BF69E29841C6DF0A60DF68C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B0AEB877C5F05D847FE4269A;
+			remoteInfo = PhotoPortMedia;
+		};
+		2F2A5A19CF973327D11211A9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1BF69E29841C6DF0A60DF68C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 50E805082520999F5015CDC4;
+			remoteInfo = PhotoPortReceiver;
+		};
+		472C2D813D2EBA0AC9898CE4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1BF69E29841C6DF0A60DF68C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 50E805082520999F5015CDC4;
+			remoteInfo = PhotoPortReceiver;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FB14E5E3F10850FB2D1CB4BC /* Embed Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				72201663342CDAA53622EA66 /* PhotoPortMedia in Embed Dependencies */,
+			);
+			name = "Embed Dependencies";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		04C52ABFA7B40361A9A71CDD /* PhotoPort.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = PhotoPort.icns; sourceTree = "<group>"; };
+		054AE15182CF9B8221B7E268 /* PlaybackProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackProbe.swift; sourceTree = "<group>"; };
+		1646F173C1B7C36914E49A5D /* LiveTemplate.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = LiveTemplate.plist; sourceTree = "<group>"; };
+		1C7DF594465BAE425D638B7A /* bridge */ = {isa = PBXFileReference; lastKnownFileType = folder; path = bridge; sourceTree = SOURCE_ROOT; };
+		1C93340280BD708148E2F44F /* PhotoPortMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoPortMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1E40D3FA0FDBE6A12B022D15 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		1FE94E484FD07CBE72945F2F /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		5496BDA22B20A89408760B86 /* Home.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home.swift; sourceTree = "<group>"; };
+		90C5A9A5CF2156129DC0E298 /* ReceiverUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiverUITests.swift; sourceTree = "<group>"; };
+		92EBCE70A2CCBC00FFA449AB /* PhotoPortIntegrationTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PhotoPortIntegrationTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		932972AF64C8B502FC6951C5 /* Ledger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ledger.swift; sourceTree = "<group>"; };
+		9A83D151133EA95FE165EA55 /* Motion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Motion.swift; sourceTree = "<group>"; };
+		A081950D908DB91076554106 /* PeerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeerTests.swift; sourceTree = "<group>"; };
+		B39DC75F3E706EA240EAA24A /* Importer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Importer.swift; sourceTree = "<group>"; };
+		B4BC9CC1540FFE7A005A70D0 /* PhotoPortUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PhotoPortUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B82CA7F46EF48DB4E853B3EC /* PhotoPortReceiver.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PhotoPortReceiver.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC4947F908FD379E03DC1367 /* DirectImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectImport.swift; sourceTree = "<group>"; };
+		C6A0BD412F6543A5D9364903 /* PhotoPortMedia */ = {isa = PBXFileReference; includeInIndex = 0; path = PhotoPortMedia; sourceTree = BUILT_PRODUCTS_DIR; };
+		CCAA025CBE749157C1D1325C /* Peer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Peer.swift; sourceTree = "<group>"; };
+		D7A4ACA437D5E4C1ED0E1FF8 /* PhotoPortMac.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPortMac.swift; sourceTree = "<group>"; };
+		F2816460A3A42C1C4C8F6795 /* USBInbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USBInbox.swift; sourceTree = "<group>"; };
+		F6B9C890369ADA3154F8F425 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0EB4F24F0923F6C1944F5795 /* Integration */ = {
+			isa = PBXGroup;
+			children = (
+				A081950D908DB91076554106 /* PeerTests.swift */,
+				054AE15182CF9B8221B7E268 /* PlaybackProbe.swift */,
+			);
+			name = Integration;
+			path = Tests/Integration;
+			sourceTree = "<group>";
+		};
+		3F105BA82188E43C07436F5C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				90C5A9A5CF2156129DC0E298 /* ReceiverUITests.swift */,
+			);
+			name = iOS;
+			path = Tests/iOS;
+			sourceTree = "<group>";
+		};
+		79CE9DBD7137F3EC9828CE5D /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1646F173C1B7C36914E49A5D /* LiveTemplate.plist */,
+				9A83D151133EA95FE165EA55 /* Motion.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		8C61ADD8FBB9E59983A666F6 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				04C52ABFA7B40361A9A71CDD /* PhotoPort.icns */,
+				D7A4ACA437D5E4C1ED0E1FF8 /* PhotoPortMac.swift */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		8F9FBC8CFC04FBD3CE3C4694 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				92EBCE70A2CCBC00FFA449AB /* PhotoPortIntegrationTests.xctest */,
+				1C93340280BD708148E2F44F /* PhotoPortMac.app */,
+				C6A0BD412F6543A5D9364903 /* PhotoPortMedia */,
+				B82CA7F46EF48DB4E853B3EC /* PhotoPortReceiver.app */,
+				B4BC9CC1540FFE7A005A70D0 /* PhotoPortUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EA0696B11A66BE51AE0F49A6 = {
+			isa = PBXGroup;
+			children = (
+				1C7DF594465BAE425D638B7A /* bridge */,
+				0EB4F24F0923F6C1944F5795 /* Integration */,
+				F1FAE1980F7BDD49A5CABD93 /* iOS */,
+				3F105BA82188E43C07436F5C /* iOS */,
+				8C61ADD8FBB9E59983A666F6 /* macOS */,
+				ED307B14CF948DB92E55E6F9 /* Media */,
+				79CE9DBD7137F3EC9828CE5D /* Shared */,
+				8F9FBC8CFC04FBD3CE3C4694 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ED307B14CF948DB92E55E6F9 /* Media */ = {
+			isa = PBXGroup;
+			children = (
+				1E40D3FA0FDBE6A12B022D15 /* main.swift */,
+			);
+			name = Media;
+			path = Tools/Media;
+			sourceTree = "<group>";
+		};
+		F1FAE1980F7BDD49A5CABD93 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				F6B9C890369ADA3154F8F425 /* Assets.xcassets */,
+				BC4947F908FD379E03DC1367 /* DirectImport.swift */,
+				5496BDA22B20A89408760B86 /* Home.swift */,
+				B39DC75F3E706EA240EAA24A /* Importer.swift */,
+				932972AF64C8B502FC6951C5 /* Ledger.swift */,
+				1FE94E484FD07CBE72945F2F /* Package.swift */,
+				CCAA025CBE749157C1D1325C /* Peer.swift */,
+				F2816460A3A42C1C4C8F6795 /* USBInbox.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0374D4F29E32E5BF3C424C7A /* PhotoPortUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE45EDCFA2171D11FEF3E072 /* Build configuration list for PBXNativeTarget "PhotoPortUITests" */;
+			buildPhases = (
+				BF9EFB5BCB2CBC0651B0B3AB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D7E9B0624C14F4A95ACDC480 /* PBXTargetDependency */,
+			);
+			name = PhotoPortUITests;
+			packageProductDependencies = (
+			);
+			productName = PhotoPortUITests;
+			productReference = B4BC9CC1540FFE7A005A70D0 /* PhotoPortUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		50E805082520999F5015CDC4 /* PhotoPortReceiver */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB2F2F25B41705DCCB0224DB /* Build configuration list for PBXNativeTarget "PhotoPortReceiver" */;
+			buildPhases = (
+				FD81974A98F4A7EE7EB417CE /* Sources */,
+				6374FEFFD5231A6004DEC134 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhotoPortReceiver;
+			packageProductDependencies = (
+			);
+			productName = PhotoPortReceiver;
+			productReference = B82CA7F46EF48DB4E853B3EC /* PhotoPortReceiver.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8903ACE2A881E9A85D8C6082 /* PhotoPortMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6FF8CE5AC8A42EB6D31119EA /* Build configuration list for PBXNativeTarget "PhotoPortMac" */;
+			buildPhases = (
+				3D687ECBD613E8AA59DE9606 /* Sources */,
+				BB384CCC5C4F49A0C0D0440B /* Resources */,
+				FB14E5E3F10850FB2D1CB4BC /* Embed Dependencies */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C28BCAF7F83B8455BB598332 /* PBXTargetDependency */,
+			);
+			name = PhotoPortMac;
+			packageProductDependencies = (
+			);
+			productName = PhotoPortMac;
+			productReference = 1C93340280BD708148E2F44F /* PhotoPortMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9E2DE10C94CEAF9B247CD01A /* PhotoPortIntegrationTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8D015254E7EBC45FCE37199 /* Build configuration list for PBXNativeTarget "PhotoPortIntegrationTests" */;
+			buildPhases = (
+				CF49238B0C454517A2A97591 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FFB427F8750409E54C443DC9 /* PBXTargetDependency */,
+			);
+			name = PhotoPortIntegrationTests;
+			packageProductDependencies = (
+			);
+			productName = PhotoPortIntegrationTests;
+			productReference = 92EBCE70A2CCBC00FFA449AB /* PhotoPortIntegrationTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B0AEB877C5F05D847FE4269A /* PhotoPortMedia */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F8A3020829F886DAD18FF97 /* Build configuration list for PBXNativeTarget "PhotoPortMedia" */;
+			buildPhases = (
+				42B7574C19B72E9065E2276B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhotoPortMedia;
+			packageProductDependencies = (
+			);
+			productName = PhotoPortMedia;
+			productReference = C6A0BD412F6543A5D9364903 /* PhotoPortMedia */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1BF69E29841C6DF0A60DF68C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0374D4F29E32E5BF3C424C7A = {
+						TestTargetID = 50E805082520999F5015CDC4;
+					};
+				};
+			};
+			buildConfigurationList = F7598B7E5CA6C3FA589A10D1 /* Build configuration list for PBXProject "PhotoPort" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = EA0696B11A66BE51AE0F49A6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8F9FBC8CFC04FBD3CE3C4694 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				50E805082520999F5015CDC4 /* PhotoPortReceiver */,
+				B0AEB877C5F05D847FE4269A /* PhotoPortMedia */,
+				8903ACE2A881E9A85D8C6082 /* PhotoPortMac */,
+				9E2DE10C94CEAF9B247CD01A /* PhotoPortIntegrationTests */,
+				0374D4F29E32E5BF3C424C7A /* PhotoPortUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6374FEFFD5231A6004DEC134 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				816DC7EAA1BE4225CC2C8426 /* Assets.xcassets in Resources */,
+				6EBF996BB092CA572192F70B /* LiveTemplate.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB384CCC5C4F49A0C0D0440B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				090F17F24699EC715A22377D /* LiveTemplate.plist in Resources */,
+				3F44F2FE66D7F384C08CF412 /* PhotoPort.icns in Resources */,
+				82DC205AA12251496197B516 /* bridge in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3D687ECBD613E8AA59DE9606 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA71507A7891675399FBA52F /* PhotoPortMac.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42B7574C19B72E9065E2276B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9EEFF66E6E68ECB27CAEF89B /* Motion.swift in Sources */,
+				B28B47762BCB34AAA7A3FE48 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF9EFB5BCB2CBC0651B0B3AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A24C01DAC9A1C8D2622D2AE /* ReceiverUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF49238B0C454517A2A97591 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E04BFFB61BB52F540EB49307 /* PeerTests.swift in Sources */,
+				79BBAC194F0D852D44CC4565 /* PlaybackProbe.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD81974A98F4A7EE7EB417CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				486F7EFDBF871335ECA1B173 /* DirectImport.swift in Sources */,
+				9C87E64256E4B65678531B0A /* Home.swift in Sources */,
+				E9036FEACE942D0113D5ADA3 /* Importer.swift in Sources */,
+				2642C2C567867DEC5D940779 /* Ledger.swift in Sources */,
+				42E318FBD086471797E268BF /* Motion.swift in Sources */,
+				1384D6D836873CA8B3697EDA /* Package.swift in Sources */,
+				DF9042FED284E18276DA5E02 /* Peer.swift in Sources */,
+				DC4DF7D91B1533727E7D22BD /* USBInbox.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C28BCAF7F83B8455BB598332 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B0AEB877C5F05D847FE4269A /* PhotoPortMedia */;
+			targetProxy = 2E7648EC77BEC52E8DC00A46 /* PBXContainerItemProxy */;
+		};
+		D7E9B0624C14F4A95ACDC480 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 50E805082520999F5015CDC4 /* PhotoPortReceiver */;
+			targetProxy = 2F2A5A19CF973327D11211A9 /* PBXContainerItemProxy */;
+		};
+		FFB427F8750409E54C443DC9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 50E805082520999F5015CDC4 /* PhotoPortReceiver */;
+			targetProxy = 472C2D813D2EBA0AC9898CE4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A663017FFB144EE16BC835E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		274B3214F16E94173085872C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4EF34571B741ED28D8B25A67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PhotoPort;
+				INFOPLIST_KEY_CFBundleIconFile = PhotoPort;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.desktop;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		6AE6166B7FCB8E744F8E13B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.media;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		7470C4E4EC783958B74140DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.integrationtests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoPortReceiver.app/PhotoPortReceiver";
+			};
+			name = Debug;
+		};
+		80DBD8021EE0BA9997E8BDEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.receiver.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PhotoPortReceiver;
+			};
+			name = Debug;
+		};
+		8275B788164C2FD6096FE274 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.receiver.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PhotoPortReceiver;
+			};
+			name = Release;
+		};
+		880080BAE2AE76CEA98F08BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Receiver.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.receiver;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1F03AA3BAFB559C014AAF86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.media;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B2028228FC4E42E3BE06F98A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.integrationtests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoPortReceiver.app/PhotoPortReceiver";
+			};
+			name = Release;
+		};
+		BA17E48AC1633C0A76DCD0E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PhotoPort;
+				INFOPLIST_KEY_CFBundleIconFile = PhotoPort;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.desktop;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		FA04B5BDB0C86041A7698D7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Receiver.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.photoport.receiver;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6FF8CE5AC8A42EB6D31119EA /* Build configuration list for PBXNativeTarget "PhotoPortMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4EF34571B741ED28D8B25A67 /* Debug */,
+				BA17E48AC1633C0A76DCD0E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7F8A3020829F886DAD18FF97 /* Build configuration list for PBXNativeTarget "PhotoPortMedia" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1F03AA3BAFB559C014AAF86 /* Debug */,
+				6AE6166B7FCB8E744F8E13B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B8D015254E7EBC45FCE37199 /* Build configuration list for PBXNativeTarget "PhotoPortIntegrationTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7470C4E4EC783958B74140DF /* Debug */,
+				B2028228FC4E42E3BE06F98A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CB2F2F25B41705DCCB0224DB /* Build configuration list for PBXNativeTarget "PhotoPortReceiver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				880080BAE2AE76CEA98F08BD /* Debug */,
+				FA04B5BDB0C86041A7698D7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F7598B7E5CA6C3FA589A10D1 /* Build configuration list for PBXProject "PhotoPort" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				274B3214F16E94173085872C /* Debug */,
+				0A663017FFB144EE16BC835E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE45EDCFA2171D11FEF3E072 /* Build configuration list for PBXNativeTarget "PhotoPortUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80DBD8021EE0BA9997E8BDEF /* Debug */,
+				8275B788164C2FD6096FE274 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1BF69E29841C6DF0A60DF68C /* Project object */;
+}

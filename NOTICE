@@ -1,0 +1,12 @@
+PhotoPort is provided under the MIT License. Its Gradle Wrapper and the ZXing
+QR encoder dependency are distributed under Apache License 2.0. See
+LICENSES/Apache-2.0.txt and LICENSES/Gradle-NOTICE.txt.
+
+Gradle Wrapper: Copyright the original author or authors.
+ZXing core: Copyright ZXing authors. https://github.com/zxing/zxing
+The Android build resolves ZXing from Maven Central.
+
+The Apple platform frameworks, Android SDK, ADB, FFmpeg and ExifTool are
+external platform or runtime dependencies, governed by their respective terms.
+The synthetic Live Photo metadata template is generated from a test pattern
+and a fixed placeholder identifier. It contains no user photograph.

@@ -1,0 +1,17 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+__pycache__/
+.gradle/
+.gradle-home/
+build/
+local.properties
+*.apk
+*.ipa
+*.mpack
+*.photoslibrary
+*.mobileprovision
+*.p12
+.env
+.ruff_cache/
+*.xcresult/
