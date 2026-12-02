@@ -7,9 +7,11 @@ out="$(cd "$1" && pwd)"
 dd="$(mktemp -d "${TMPDIR:-/tmp}/PhotoPort-release.XXXXXXXX")"
 trap 'rm -rf "$dd"' EXIT
 xcodebuild -quiet -project "$root/PhotoPort.xcodeproj" -scheme PhotoPortMac -configuration Release -destination 'generic/platform=macOS' -derivedDataPath "$dd" CODE_SIGN_IDENTITY=- build
-xcodebuild -quiet -project "$root/PhotoPort.xcodeproj" -scheme PhotoPortReceiver -configuration Release -destination 'generic/platform=iOS Simulator' -derivedDataPath "$dd" build
+xcodebuild -quiet -project "$root/PhotoPort.xcodeproj" -scheme PhotoPortReceiver -configuration Release -destination 'generic/platform=iOS Simulator' -derivedDataPath "$dd" CODE_SIGNING_ALLOWED=NO build
 mac="$dd/Build/Products/Release/PhotoPortMac.app"
 sim="$dd/Build/Products/Release-iphonesimulator/PhotoPortReceiver.app"
+codesign --force --sign - "$sim"
+codesign --verify --deep --strict "$sim"
 codesign --verify --deep --strict "$mac"
 test -x "$mac/Contents/MacOS/PhotoPortMedia"
 test -s "$mac/Contents/Resources/LiveTemplate.plist"

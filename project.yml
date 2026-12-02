@@ -46,11 +46,8 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: org.photoport.desktop
-        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: MacInfo.plist
         ENABLE_APP_SANDBOX: NO
-        INFOPLIST_KEY_CFBundleIconFile: PhotoPort
-        INFOPLIST_KEY_CFBundleDisplayName: PhotoPort
-        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.photography
   PhotoPortIntegrationTests:
     type: bundle.unit-test
     platform: iOS
