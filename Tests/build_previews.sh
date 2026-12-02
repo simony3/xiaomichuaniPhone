@@ -6,10 +6,13 @@ mkdir -p "$1"
 out="$(cd "$1" && pwd)"
 dd="$(mktemp -d "${TMPDIR:-/tmp}/PhotoPort-release.XXXXXXXX")"
 trap 'rm -rf "$dd"' EXIT
-xcodebuild -quiet -project "$root/PhotoPort.xcodeproj" -scheme PhotoPortMac -configuration Release -destination 'generic/platform=macOS' -derivedDataPath "$dd" CODE_SIGN_IDENTITY=- build
-xcodebuild -quiet -project "$root/PhotoPort.xcodeproj" -scheme PhotoPortReceiver -configuration Release -destination 'generic/platform=iOS Simulator' -derivedDataPath "$dd" CODE_SIGNING_ALLOWED=NO build
+xcodebuild -quiet -project "$root/PhotoPort.xcodeproj" -scheme PhotoPortMac -configuration Release -destination 'generic/platform=macOS' -derivedDataPath "$dd" CODE_SIGN_IDENTITY=- GCC_GENERATE_DEBUGGING_SYMBOLS=NO build
+xcodebuild -quiet -project "$root/PhotoPort.xcodeproj" -scheme PhotoPortReceiver -configuration Release -destination 'generic/platform=iOS Simulator' -derivedDataPath "$dd" CODE_SIGNING_ALLOWED=NO GCC_GENERATE_DEBUGGING_SYMBOLS=NO build
 mac="$dd/Build/Products/Release/PhotoPortMac.app"
 sim="$dd/Build/Products/Release-iphonesimulator/PhotoPortReceiver.app"
+xcrun strip -S "$mac/Contents/MacOS/PhotoPortMedia" "$mac/Contents/MacOS/PhotoPortMac" "$sim/PhotoPortReceiver"
+codesign --force --sign - "$mac/Contents/MacOS/PhotoPortMedia"
+codesign --force --sign - "$mac"
 codesign --force --sign - "$sim"
 codesign --verify --deep --strict "$sim"
 codesign --verify --deep --strict "$mac"
