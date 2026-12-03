@@ -1,7 +1,15 @@
 import AppKit
 import SwiftUI
 
+private enum PhotoPortBrand {
+  static let icon: NSImage? = Bundle.main.url(forResource: "PhotoPort", withExtension: "icns")
+    .flatMap { NSImage(contentsOf: $0) }
+}
+
 @main struct PhotoPortMac: App {
+  init() {
+    if let icon = PhotoPortBrand.icon { NSApplication.shared.applicationIconImage = icon }
+  }
   var body: some Scene {
     WindowGroup("PhotoPort") { WorkspaceView().frame(minWidth: 730, minHeight: 560) }
       .defaultSize(width: 850, height: 650)
@@ -211,7 +219,13 @@ struct WorkspaceView: View {
         }
       }.disabled(vm.busy).padding(16).frame(minWidth: 210, idealWidth: 245, maxWidth: 330)
       VStack(alignment: .leading, spacing: 16) {
-        Text("照片迁移").font(.largeTitle.weight(.semibold))
+        HStack(spacing: 10) {
+          if let icon = PhotoPortBrand.icon {
+            Image(nsImage: icon).resizable().scaledToFit().frame(width: 42, height: 42)
+              .accessibilityHidden(true)
+          }
+          Text("照片迁移").font(.largeTitle.weight(.semibold))
+        }
         Grid(alignment: .leading, horizontalSpacing: 12, verticalSpacing: 12) {
           GridRow {
             Text("照片来源")

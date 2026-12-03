@@ -47,6 +47,17 @@ struct Home: View {
           }
         }
       }.navigationTitle("PhotoPort")
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+          ToolbarItem(placement: .principal) {
+            HStack(spacing: 8) {
+              Image("PhotoPortMark").resizable().frame(width: 30, height: 30)
+                .clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
+                .accessibilityHidden(true)
+              Text("PhotoPort").font(.headline)
+            }
+          }
+        }
         .task {
           let request = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
             .appendingPathComponent("companion-request.json")
